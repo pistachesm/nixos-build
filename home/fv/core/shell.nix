@@ -37,8 +37,8 @@
 	  # Nix package manager aliases.
 	  nix-switch = "sudo nixos-rebuild switch --flake /home/fv/Code/nixos-build#Zzy";
 	  nix-test = "sudo nixos-rebuild test --flake /home/fv/Code/nixos-build#Zzy";
-	  nix-check = "nix flake check /home/fv/Code/nixos-build";
-	  nix-update = "nix flake update /home/fv/Code/nixos-build";
+	  nix-check = "sudo nix flake check /home/fv/Code/nixos-build#Zzy";
+	  nix-update = "sudo nix flake update /home/fv/Code/nixos-build#Zzy";
 	  buildir = "cd ~/Code/nixos-build";
 	  
 	};
