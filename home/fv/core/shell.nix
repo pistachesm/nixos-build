@@ -30,6 +30,9 @@
 	  diff = "kitty +kitten diff";
 	  wtf = "cht.sh";
 	  cpr = "rsync -avh --info=progress2";
+	  performance = "sudo tlpctl set performance";
+	  balanced = "sudo tlpctl set balanced";
+	  power-saver = "sudo tlpctl set power-saver";
 
 	  # Nix package manager aliases.
 	  nix-switch = "sudo nixos-rebuild switch --flake /home/fv/Code/nixos-build#Zzy";
