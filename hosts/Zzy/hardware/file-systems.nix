@@ -8,7 +8,7 @@
   fileSystems."/" =
     { device = "/dev/disk/by-label/NIXSYS";
       fsType = "ext4";
-      options = [ "noatime" "commit=120" ];
+      options = [ "noatime" ];
     };
 
   fileSystems."/boot" =
