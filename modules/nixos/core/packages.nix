@@ -18,7 +18,7 @@
     nvme-cli
 	openssh
 	lm_sensors
-	nvtopPackages.amd
+	nvtop
 	vulkan-tools
 	mesa-demos
 	util-linux

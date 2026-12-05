@@ -13,7 +13,9 @@
 	  KITTY_ENABLE_WAYLAND = "1";
 	  KITTY_SHELL_INTEGRATION = "enabled";
 	  TERMINAL = "kitty";
-	  QT_QPA_PLATFORM= "wayland"; 
+	  QT_QPA_PLATFORM = "wayland"; 
+	  WAYLAND_DISPLAY = "wayland-1";
+	  XDG_RUNTIME_DIR = "/run/user/1000";
 	};
 
   };
