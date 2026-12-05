@@ -2,8 +2,6 @@
 
 {
 
-  nixpkgs.config.allowUnfree = true;
-
   programs.steam = {
 	enable = true;
 	fontPackages = [ pkgs.source-han-sans ];

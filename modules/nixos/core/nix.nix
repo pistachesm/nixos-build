@@ -12,7 +12,8 @@
         "unrar"
 		"obsidian"
 		"starsector"
-		"steam-1.0.0.87"
+		"steam"
+		"steam-unwrapped"
 	  ];
     };
 

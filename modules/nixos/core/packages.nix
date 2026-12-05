@@ -25,5 +25,7 @@
 	libdrm
 	amdgpu_top
 	rpi-imager
+	f3
+	fio
   ];
 }
