@@ -284,11 +284,11 @@ gestures {
 
 // This are the environment variables chained to the session of niri itself
 
-//environment {
+environment {
 //    NIXOS_OZONE_WL "1"
-//	WAYLAND_DISPLAY "wayland-1"
-//	DISPLAY ":0"
-//}
+	WAYLAND_DISPLAY "wayland-1"
+	DISPLAY ":0"
+}
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"

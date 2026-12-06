@@ -1,42 +1,32 @@
-
 { pkgs, lib, ... }:
 
 let
   imager = pkgs.rpi-imager;
 
-  imagerPolicy = pkgs.writeTextFile {
-    name = "rpi-imager-polkit-policy";
+  launcher = pkgs.writeShellScriptBin "rpi-imager-admin" ''
+    exec /run/wrappers/bin/pkexec ${pkgs.coreutils}/bin/env \
+      QT_QPA_PLATFORM=wayland \
+      WAYLAND_DISPLAY="$WAYLAND_DISPLAY" \
+      XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" \
+      ${lib.getExe imager} "$@"
+  '';
 
-    destination =
-      "/share/polkit-1/actions/com.raspberrypi.rpi-imager.policy";
-
-    text = ''
-      <?xml version="1.0" encoding="UTF-8"?>
-      <policyconfig>
-        <vendor>Raspberry Pi Ltd</vendor>
-
-        <action id="com.raspberrypi.rpi-imager.run">
-          <description>Run Raspberry Pi Imager</description>
-          <message>Authentication is required to run Raspberry Pi Imager</message>
-
-          <defaults>
-            <allow_any>auth_admin</allow_any>
-            <allow_inactive>auth_admin</allow_inactive>
-            <allow_active>auth_admin</allow_active>
-          </defaults>
-
-          <annotate key="org.freedesktop.policykit.exec.path">${lib.getExe imager}</annotate>
-          <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
-        </action>
-      </policyconfig>
-    '';
+  desktopItem = pkgs.makeDesktopItem {
+    name = "rpi-imager-admin";
+    desktopName = "Raspberry Pi Imager (Admin)";
+    comment = "Write operating system images to storage devices";
+    exec = "${lib.getExe launcher}";
+    icon = "rpi-imager";
+    categories = [ "Utility" ];
+    terminal = false;
   };
 
 in
 {
   environment.systemPackages = [
     imager
-    imagerPolicy
+    launcher
+    desktopItem
   ];
 }
 
