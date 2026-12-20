@@ -28,7 +28,7 @@
       
 	  # Tool's aliases.  
 	  diff = "kitty +kitten diff";
-	  wtf = "cht.sh";
+	  wtf = "tealdeer";
 	  cpr = "rsync -avh --info=progress2";
 	  performance = "sudo tlpctl set performance";
 	  balanced = "sudo tlpctl set balanced";

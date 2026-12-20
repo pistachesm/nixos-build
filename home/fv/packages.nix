@@ -7,7 +7,7 @@
 	nodejs_24
     
 	#Cheat sheet for commands.
-	cht-sh
+	tealdeer
 	
 	# Document viewer.
 	zathura
