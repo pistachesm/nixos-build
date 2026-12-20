@@ -23,6 +23,12 @@
 	  publicShare = null;
 	  templates = null;
 	};
+    mimeApps = {
+	  enable = true;
+	  defaultApplications = {
+		"application/pdf" = "org.pwmt.zathura.desktop";
+	  };
+	};
   };
 
   systemd.user.tmpfiles.rules = [ "d %h/.local/bin 0700 - - -" ];
