@@ -1,0 +1,16 @@
+# Resultados de compilación de nix.
+/result
+/result-*
+
+# Archivos temporales.
+*.swp
+*.swo
+*~
+
+# Secretos.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
