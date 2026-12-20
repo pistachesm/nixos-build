@@ -1,4 +1,4 @@
-{ modulesPath, ... }:
+{ modulesPath, config, pkgs, ... }:
 
 {
   imports = [ (modulesPath + "/installer/scan/not-detected.nix") ];
@@ -13,12 +13,12 @@
         "rtsx_pci_sdmmc"
         "thunderbolt"
       ];
-      kernelModules = [ "amdgpu" "ideapad_laptop" ];
+      kernelModules = [ "zenpower" "amdgpu" "ideapad_laptop" ];
     };
 
     kernelModules = [ "kvm-amd" ];
-    extraModulePackages = [];
+    extraModulePackages = [ config.boot.kernelPackages.zenpower ];
 
-	blacklistedKernelModules = [];
+	blacklistedKernelModules = [ "k10temp" ];
   };
 }
