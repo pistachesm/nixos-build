@@ -13,6 +13,7 @@
     pciutils
     linux-firmware
     clinfo
+	hwinfo
     brightnessctl
     bubblewrap
     nvme-cli

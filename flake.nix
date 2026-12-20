@@ -33,6 +33,7 @@
 
         modules = [
           ./hosts/Zzy
+		  ./receptor-zzy-pi.nix
 
      	  nixos-hardware.nixosModules.lenovo-ideapad-slim-5
 
