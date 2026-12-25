@@ -107,6 +107,11 @@ output "eDP-1" {
     // position x=0 y=0
 }
 
+cursor {
+	xcursor-theme "Bibata-Modern-Ice"
+    xcursor-size 24
+}
+
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Layout

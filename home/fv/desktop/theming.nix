@@ -50,7 +50,7 @@ in
 	gtk.enable = true;
 	package = pkgs.bibata-cursors;
 	name = "Bibata-Modern-Ice";
-	size = 18;
+	size = 24;
   };
 
   dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
