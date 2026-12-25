@@ -69,7 +69,9 @@
     };
   };
 
- services.swayidle = {
+  systemd.user.services.swayidle.Service.Slice = "session.slice";
+
+  services.swayidle = {
     enable = true;
 
     timeouts = [

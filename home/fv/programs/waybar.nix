@@ -2,6 +2,8 @@
 
 {
 
+  systemd.user.services.waybar.Service.Slice = "session.slice";
+
   programs.waybar = {
     enable = true;
     systemd = {

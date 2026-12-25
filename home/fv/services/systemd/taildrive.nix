@@ -19,6 +19,7 @@ in
 
     Service = {
       Type = "simple";
+      Slice = "background.slice";
 
       Environment = "PATH=/run/wrappers/bin:${pkgs.fuse3}/bin:/run/current-system/sw/bin";
 

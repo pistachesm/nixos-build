@@ -2,6 +2,9 @@
 
 {
 
+  systemd.user.services.cliphist-images.Service.Slice = "background-graphical.slice";
+  systemd.user.services.wl-clip-persist.Service.Slice = "background-graphical.slice";
+
   services.cliphist = {
     enable = true;
 	allowImages = true;
@@ -27,7 +30,7 @@
 	  Type = "simple";
 	  ExecStart = lib.mkDefault "${pkgs.wl-clipboard}/bin/wl-paste --watch ${pkgs.cliphist}/bin/cliphist store";
       Restart = "on-failure";
-	  Slice = "app-graphical.slice";
+	  Slice = "background-graphical.slice";
 	};
   };
 
