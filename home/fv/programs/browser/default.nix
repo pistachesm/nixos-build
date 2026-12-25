@@ -3,6 +3,7 @@
 {
   imports = [
     ./firefox.nix
-    ./w3m.nix
+    # ./w3m.nix
+    ./elinks.nix
   ];
 }

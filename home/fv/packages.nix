@@ -20,6 +20,10 @@
 	playerctl
 	duf
 	wlr-randr
+	fzf
+	jq
+	pandoc
+	glow
     
 	# Libraries.
 	libsForQt5.qt5ct

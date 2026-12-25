@@ -3,8 +3,7 @@
 {
 
   imports = [
-    ./browser/firefox.nix
-    ./browser/w3m.nix
+    ./browser
     ./terminal/kitty.nix
     ./bat.nix
 	./lf.nix
@@ -17,8 +16,7 @@
     ./waybar.nix
 	#./ashell.nix
 	./ripgrep.nix
-    ./editor/nixvim
-    ./editor/VScode.nix
+    ./editor
     ./zoxide.nix
 	./fd.nix
 	./obsidian.nix
