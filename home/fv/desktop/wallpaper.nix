@@ -16,6 +16,7 @@
 	};
 	Service = {
 	  Type = "simple";
+      Slice = "background-graphical.slice";
 	  ExecStart = "${pkgs.awww}/bin/awww-daemon";
 	  Restart = "on-failure";
 	};
