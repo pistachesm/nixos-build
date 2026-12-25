@@ -4,7 +4,7 @@
   
   powerManagement.enable = true;
   
-  services.power-profiles-daemon.enable = false;
+  services.upower.enable = true;
 
   services.tlp = {
     enable = true;
@@ -21,4 +21,7 @@
 	  STOP_CHARGE_THRESH_BAT0 = 1;
     };
   };
+
+  services.power-profiles-daemon.enable = false;
+
 }

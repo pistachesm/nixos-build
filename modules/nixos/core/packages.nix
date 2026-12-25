@@ -5,6 +5,7 @@
     wget
     curl
     tree
+	nix-search-cli
     coreutils
 	coreboot-utils
     e2fsprogs

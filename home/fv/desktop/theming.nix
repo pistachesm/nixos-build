@@ -26,11 +26,6 @@ in
 	  package = pkgs.kora-icon-theme;
 	};
   
-    cursorTheme = {
-      name = "Adwaita";
-      package = pkgs.bibata-cursors;
-      size = 18;
-	};
 	gtk3.extraConfig.gtk-application-prefer-dark-theme = true;
   };
 

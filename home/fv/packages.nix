@@ -3,8 +3,9 @@
 {
   home.packages = with pkgs; [
     
-	# Lenguage nodejs.
+	# Lenguages.
 	nodejs_24
+	python316
     
 	#Cheat sheet for commands.
 	tealdeer
