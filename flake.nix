@@ -21,9 +21,16 @@
       url = "github:nix-community/nixvim";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    
+	zen-browser = {
+      url = "github:0xc000022070/zen-browser-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.home-manager.follows = "home-manager";
+	};
+
   };
 
-  outputs = inputs@{ self, nixpkgs, nixos-hardware, home-manager, nix-index-database, codex-desktop-nixos, nixvim, ... }:
+  outputs = inputs@{ self, nixpkgs, nixos-hardware, home-manager, nix-index-database, codex-desktop-nixos, nixvim, zen-browser, ... }:
     let
       system = "x86_64-linux";
     in {

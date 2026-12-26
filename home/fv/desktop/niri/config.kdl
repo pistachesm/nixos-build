@@ -365,7 +365,7 @@ window-rule {
     // This app-id regular expression will work for both:
     // - host Firefox (app-id is "firefox")
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
-    match app-id=r#"firefox$"# title="^Picture-in-Picture$"
+    match app-id=r#"^(firefox|zen-beta)$"# title="^Picture-in-Picture$"
     open-floating true
 }
 
@@ -424,7 +424,7 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+Return hotkey-overlay-title="Open a Terminal: Kitty" { spawn "uwsm" "app" "--" "kitty"; }
-    Mod+W hotkey-overlay-title="Open a Browser: Firefox" { spawn "uwsm" "app" "--" "firefox"; }
+    Mod+W hotkey-overlay-title="Open a Browser: Zen" { spawn "uwsm" "app" "--" "zen-beta"; }
     Mod+R hotkey-overlay-title="Application launcher: Fuzzel" { spawn "uwsm" "app" "--" "fuzzel"; }
     Mod+E hotkey-overlay-title="File Browser: PCManFM-Qt" { spawn "uwsm" "app" "--" "pcmanfm-qt"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: Hyprlock" { spawn "uwsm" "app" "--" "hyprlock"; }

@@ -7,6 +7,7 @@
     ./packages.nix
     ./programs
     ./services
+    ./scripts
   ];
 
   home.username = "fv";

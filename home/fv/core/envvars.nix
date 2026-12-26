@@ -14,7 +14,7 @@
 	  PAGER = "bat";
 	  MANPAGER = "bat -l man -p";
 	  MANROFFOPT = "-c";
-	  BROWSER = "firefox";
+	  BROWSER = "zen-beta";
 	  KITTY_ENABLE_WAYLAND = "1";
 	  KITTY_SHELL_INTEGRATION = "enabled";
 	  TERMINAL = "kitty";
