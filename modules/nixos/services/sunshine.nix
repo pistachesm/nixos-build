@@ -5,7 +5,7 @@
   services.sunshine = {
     enable = true;
     autoStart = true;
-    openFirewall = true;
+    openFirewall = false;
     capSysAdmin = false;
 
     settings = {
