@@ -7,17 +7,17 @@
     "vm.page-cluster" = 0;
   };
 
-  # Propagate the session's best-effort protection through its ancestors.
-  environment.etc."systemd/system/user.slice.d/50-zzy-memory.conf".text = ''
-    [Slice]
-    MemoryLow=384M
-  '';
-  environment.etc."systemd/system/user-1000.slice.d/50-zzy-memory.conf".text = ''
-    [Slice]
-    MemoryLow=384M
-  '';
-  environment.etc."systemd/system/user@1000.service.d/50-zzy-memory.conf".text = ''
-    [Service]
-    MemoryLow=384M
-  '';
+  # Extend vendor units rather than replacing their definitions.
+  systemd.slices."user" = {
+    overrideStrategy = "asDropin";
+    sliceConfig.MemoryLow = "384M";
+  };
+  systemd.slices."user-1000" = {
+    overrideStrategy = "asDropin";
+    sliceConfig.MemoryLow = "384M";
+  };
+  systemd.services."user@1000" = {
+    overrideStrategy = "asDropin";
+    serviceConfig.MemoryLow = "384M";
+  };
 }
