@@ -25,8 +25,8 @@
 	extest.enable = true;
 	protontricks.enable = true;
     
-    remotePlay.openFirewall = true;
-    localNetworkGameTransfers.openFirewall = true;
+    remotePlay.openFirewall = false;
+    localNetworkGameTransfers.openFirewall = false;
   
   };
  
