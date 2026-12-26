@@ -8,7 +8,6 @@
     CPUWeight=200
     IOWeight=200
     MemoryLow=384M
-    DefaultMemoryLow=384M
   '';
   xdg.configFile."systemd/user/app.slice.d/50-zzy-resources.conf".text = ''
     [Slice]
